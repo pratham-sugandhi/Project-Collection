@@ -1,0 +1,89 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# UV
+# ==============================
+.venv/
+venv/
+uv-cache/
+.python-version
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ==============================
+# PDF Files
+# ==============================
+*.pdf
+
+# Keep sample PDFs if needed
+# !data/sample.pdf
+
+# ==============================
+# Resume Uploads / Generated Files
+# ==============================
+uploads/
+output/
+generated/
+temp/
+tmp/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Testing / Coverage
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Pydantic
+# ==============================
+# No special Pydantic ignore required.
+# Keep your Pydantic models and schemas tracked.
+
+# ==============================
+# Groq
+# ==============================
+# Never commit API keys or credentials.
